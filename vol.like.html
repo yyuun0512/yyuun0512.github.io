@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+@font-face {
+    font-family: "GabiaHeuldot.otf";
+    src: url(font/GabiaHeuldot.otf);
+    font-display: block;
+}
+@font-face {
+    font-family: "josefin";
+    src: url(font/josefin-sans.bold.ttf);
+    font-display: block;
+}
+body{        height: 100%;
+             font-family: "GabiaHeuldot.otf";
+             margin: 0;
+}
+li{
+             list-style-type: none;
+}
+#logo {
+             float: left;
+             padding-left: 60px;
+             margin-top: 15px;
+             font-size: 16px;
+}
+#logo p a{
+             text-decoration: none;
+             color: black;
+}
+#nav {
+             float: right;
+             font-size: 14px;
+             margin-top: 30px;
+             padding-left: 20px;
+             padding-right: 60px;
+}
+#nav li{
+             display: inline;
+}
+.item {
+             margin: 0 20px 0 20px;
+             cursor: pointer;
+             transition: 0.3s;
+}
+.item a{
+             text-decoration: none;
+             color: black;
+}
+.item a:visited {
+             text-decoration: none;
+             color: black;
+}
+.item a:hover {
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+header{
+             overflow: hidden;
+             margin-bottom: 0;
+             position: relative;
+             z-index: 100;
+}
+.section-spacing{
+             margin-top: 300px;
+}
+/*해시태그 호버효과*/
+#태그내용 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+
+#태그내용2 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용2 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용2 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+
+#태그내용3 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용3 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용3 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+
+/*section 1*/
+section{
+             margin-top: -150px;
+             z-index: 1;
+}
+#소제목{     
+            margin-left: 180px;
+            margin-top: -40px;
+            display: inline-block; 
+
+}
+#소제목 p{
+            font-size: 20px;
+}
+
+#TAG{
+            font-family: "josefin";
+            margin-left: 180px;
+            padding-top: 10px;
+}
+#TAG p{
+            font-size: 20px;
+}
+#태그내용{ 
+        
+            margin-left: 180px;
+            font-size: 14px;
+}
+#태그내용 p{
+            display: inline-block;
+            margin-right: 35px;
+
+}
+#소제목이미지{ 
+            display: inline-block;
+            position: relative;
+            top: 120px;
+            left: 580px;
+            margin-left: 145px;
+            margin-top: 0px;
+            width: 20%;
+            padding-top: 60px;
+            /*border: solid 1px red;*/
+}
+#소제목이미지 img{
+            width: 100%;
+  
+}
+/*section 2*/
+#숫자넘버{ 
+            font-family: "josefin";
+            margin-left: 180px;
+            margin-top: 60px;
+}
+#숫자넘버 p{  font-size: 30px;
+}
+#프롤로그내용{
+           margin-left: 140px;
+           margin-top: 20px;
+           font-size: 14px;
+           line-height: 1.6;
+           display: inline-block;
+           width: 35%;
+           /*border: solid 1px red;*/
+}
+#프롤로그이미지1{
+            margin-left: 140px;
+            margin-top: 50px;
+            display: inline-block;
+            width: 35%;
+            height: 480px;
+            /*border: solid 1px red;*/
+}
+#프롤로그이미지2{
+            margin-left: 100px;
+            margin-top: 50px;
+            display: inline-block;
+            width: 35%;
+            height: 480px;
+            /*border: solid 1px red;*/
+}
+#프롤로그이미지1 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#프롤로그이미지1 img:hover{
+             transform: scale(1.05);
+}
+#프롤로그이미지2 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#프롤로그이미지3 img:hover{
+             transform: scale(1.05);
+}
+
+/*section 3*/
+#태그내용2{ 
+            clear: both;
+            margin-top: -20px;
+            margin-left: 180px;
+            font-size: 14px;
+}
+#태그내용2 p{
+            display: inline-block;
+            margin-right: 35px;
+
+}
+#숫자넘버2{ 
+            font-family: "josefin";
+            margin-left: 180px;
+            margin-top: 60px;
+}
+#숫자넘버2 p{  font-size: 30px;
+}
+#프롤로그내용2{
+           margin-left: 140px;
+           margin-top: 20px;
+           font-size: 14px;
+           line-height: 1.6;
+           display: inline-block;
+           width: 35%;
+           /*border: solid 1px red;*/
+}
+#음악{
+            margin-top: 20px;
+            margin-left: 145px;
+            display: inline-block;
+            vertical-align: top;
+            width: 35%;
+
+}
+#음악 audio{
+            width: 100%;
+}
+#음악 p{
+            margin-top: 0;
+            margin-bottom: 5px;
+}
+#음악상단마진{
+            margin-top: 5px;
+}
+#프롤로그이미지2{
+            margin-left: 100px;
+            margin-top: 50px;
+            display: inline-block;
+            width: 35%;
+            height: 480px;
+            /*border: solid 1px red;*/
+}
+#프롤로그이미지3{
+            margin-left: 100px;
+            margin-top: 50px;
+            display: inline-block;
+            width: 35%;
+            height: 480px;
+            /*border: solid 1px red;*/
+}
+#프롤로그이미지2 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#프롤로그이미지2 img:hover{
+             transform: scale(1.05);
+}
+#프롤로그이미지3 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#프롤로그이미지3 img:hover{
+             transform: scale(1.05);
+}
+
+/*section 4*/
+#태그내용3{ 
+        
+            margin-left: 180px;
+            font-size: 14px;
+}
+#태그내용3 p{
+            display: inline-block;
+            margin-right: 35px;
+
+}
+
+
+
+
+
+
+/*footer*/
+footer {
+             clear: both;
+             background-color:white;
+             color: black;
+             text-align:left;
+             font-size: 10px;
+             padding: 20px;
+             margin-top: 300px;
+}
+footer p{
+             display: inline-block;
+             margin: 0 10px 0 30px;
+}
+footer a{
+             text-decoration: none;
+             color: black;
+}
+
+/*반응형*/
+@media screen and (max-width: 768px) {
+#logo, #nav{
+             float: none;
+             text-align: center;
+             width: 100%;
+             padding: 0;
+}
+#nav{
+             line-height: 20px;
+             margin-top: 10px;
+}
+section{
+             margin-top: 20px;
+             padding-bottom: 50px;
+}
+.section-spacing{
+             margin-top: 50px;
+}
+#소제목{
+             margin-top: 10px;
+}
+#소제목, #TAG, #숫자넘버, #숫자넘버2{
+             margin-left: 20px;
+             width: 90%;
+             display: block;
+}
+#태그내용, #태그내용2, #태그내용3{
+             display: block;
+             width: 90%;
+             margin-left: 20px;
+}
+#태그내용 p, #태그내용2 p, #태그내용3 p{
+             margin-right: 20px;
+}
+#소제목이미지{
+             display: block;
+             position: static;
+             top: auto;
+             left: auto;
+             margin: 20px auto;
+             width: 80%;
+             padding-top: 0;
+}
+#프롤로그내용, #프롤로그내용2{
+             display: block;
+             width: 90%;
+             margin-left: 20px;
+             margin-right: 20px;
+}
+#음악{ 
+             display: block;
+             width: 90%;
+             margin: 20px 20px 0 20px;
+}
+#음악 audio {
+             width: 100%;
+}
+#프롤로그이미지1, #프롤로그이미지2, #프롤로그이미지3{
+             display: block;
+             width: 80%;
+             margin: 20px auto;
+             height: auto;
+}
+footer{
+             clear: both;
+             position: static;
+             width: 100%;
+             text-align: left;
+             margin-top: 50px;
+}
+}
+
+
+</style>
+<body>
+    <header>
+    <div id="logo">
+        <p><a href="index.html">#yun.jeong</a></p>
+    </div>
+    <nav>
+        <ul id="nav">
+            <li class="item"><a href="prologue.html">prologue: 프롤로그</a></li>
+            <li class="item"><a href="vol.childhood.html">vol.childhood: 어린 시절</a></li>
+            <li class="item"><a href="vol.like.html">vol.like: 좋아하는 것</a></li>
+            <li class="item"><a href="vol.goingforward.html">vol.going forward: 앞으로</a></li>
+            <li class="item"><a href="epilogue.html">epilogue: 에필로그</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section>
+        <!--section 1-->
+       <div id="소제목">
+           <p>vol.like: 좋아하는 것 </p>
+        </div>
+        <div id="소제목이미지">
+            <img src="image/소제목이미지 (3).jpg">
+        </div>
+        <div id="TAG">
+            <p>TAG</p>
+        </div>
+        <div id="태그내용">
+            <p><a href="#태그내용">#2025</a></p><p><a href="#태그내용">#전시 관람</a></p><p><a href="#태그내용2">#홍이삭</a></p><p><a href="#태그내용2">#잔잔한</a></p><p><a href="#태그내용3">#몽블랑</a></p>
+        </div>
+       <!--section 2-->
+       <div id="숫자넘버2">
+            <p>01. Exhibition</p>
+       </div>
+       <ul id="프롤로그내용2">
+            <p>그림을 좋아하니 자연스럽게 전시 관람을 하는게 나의 가장 큰 취미이자 행복이 되었다. 특히 전시의 매력은 천천히 그림을 바라보며 나만의 시간을 가질 수 있는 점이다. 그 중 최근 가장 인상 깊게 본 전시를 넣었다. 첫 번째는 작년 일본 여행 때 '22디자인사이트'에서 관람한 'Moji-Image-Graphic 展'이라는 전시다. 다양한 일본의 그래픽 디자인을 눈으로 볼 수 있고 색감이 다양해 좋았다. 마지막은 올해 '국현미'에서 본 '김창열 회고전'이다. 전시 내내 작가의 철학과 그림에 숨이 멎고 감탄하며 관람했다.</p>
+       </ul>
+       <div id="태그내용">
+            <p>#2024</p><p>#2025</p><p>#Moji-Image-Graphic 展</p><p>#김창열 회고전</p><p>#전시 관람</p>
+       </div>
+       </div>
+       <ul id="프롤로그이미지1">
+            <img src="image/vol.like/vol.like(1).jpg" width="100%">
+       </ul>
+       <ul id="프롤로그이미지2">
+            <img src="image/vol.like/vol.like(2).jpg" width="100%">
+       </ul>
+
+       <!--section 3-->
+    <section class="section-spacing"></section>
+          <div id="숫자넘버">
+            <p>02. Issac Hong</p>
+       </div>
+       <ul id="프롤로그내용">
+            <p>홍이삭이라는 가수를 알게 된 계기는 작년 입시 때 우연히 유튜브 영상이었다. 우연히 그의 경연 영상을 쭉 보면서 자연스럽게 하나둘씩 노래를 들으면서 깊이 빠져들게 됐다. 특히 그의 자작곡들은 자극적이지 않고 담백하며 차분한 곡들이기에 질리지 않고 계속 듣게 된다. 고르기 어려웠지만 제일 좋아하는 두 곡 '어른아이'와 '안녕 잘 지내'는 특히 가사가 인상 깊기에 넣어봤다. 최근 콘서트에 가서 그 곡들을 들을 수 있어서 좋았다.</p>
+       </ul>
+        <div id="음악">
+            <p>안녕 잘 지내</p>
+            <audio controls><source src="music/안녕잘지내.mp3"></audio>
+            <p style="color: white;">공백</p>
+            <!--<p style="color: white;">공백</p>-->
+            <p>어른아이</p>
+            <audio controls><source src="music/어른아이.mp3"></audio>
+       </div>
+       <div id="태그내용2">
+            <p>#홍이삭</p><p>#싱어송라이터</p><p>#잔잔한</p>
+       </div>
+
+       <ul id="프롤로그이미지1">
+            <img src="image/vol.like/vol.like(3).jpg" width="100%">
+       </ul>
+       <ul id="프롤로그이미지2">
+            <img src="image/vol.like/vol.like(4).jpg" width="100%">
+       </ul>
+
+       <!--section 4-->
+    <section class="section-spacing"></section>
+          <div id="숫자넘버">
+            <p>03. Mont Blanc</p>
+       </div>
+       <ul id="프롤로그내용">
+            <p>디저트 중에는 '몽블랑'을 가장 좋아한다. 한국에서는 쉽게 먹을 수가 없어서 항상 일본 여행을 가면 최대한 그때 먹으려고 한다. 다른 디저트와 다르게 많이 달지 않고 잘 맛볼 수 없는 밤이 주인공인 디저트여서 좋아한다. 일본에는 몽블랑 맛집이 많은데 한국에서는 정동에 있는 카페나 호텔에서 맛볼 수 있다.</p>
+       </ul>
+       <div id="태그내용3">
+            <p>#디저트</p><p>#몽블랑</p><p>#밤</p><p>#제발 한국에서도</p>
+       </div>
+       </div>
+       <ul id="프롤로그이미지1">
+            <img src="image/vol.like/vol.like(5).jpg" width="100%">
+       </ul>
+       <ul id="프롤로그이미지2">
+            <img src="image/vol.like/vol.like(6).jpg" width="100%">
+       </ul>
+       
+    </section>
+</main>
+
+<footer>
+    <p id="footer">#yun.jeong</p><br>
+    <p><a href="prologue.html">prologue: 프롤로그</a></p>
+    <p><a href="vol.childhood.html">vol.childhood: 어린 시절</a></p>
+    <p><a href="vol.like.html">vol.like: 좋아하는 것</a></p>
+    <p><a href="vol.goingforward.html">vol.going forward: 앞으로</a></p>
+    <p><a href="epilogue.html">epilogue: 에필로그</a></p>
+    <p>Copyright © Cho Yun Jeong. All rights reserved.</p>
+</footer>
+    
+</body>
+</html>

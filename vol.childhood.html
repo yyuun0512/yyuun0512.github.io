@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+@font-face {
+    font-family: "GabiaHeuldot.otf";
+    src: url(font/GabiaHeuldot.otf);
+    font-display: block;
+}
+@font-face {
+    font-family: "josefin";
+    src: url(font/josefin-sans.bold.ttf);
+    font-display: block;
+}
+html{
+            height: 100%;
+}
+body{
+             height: 100%;
+             font-family: "GabiaHeuldot.otf";
+             margin: 0;
+}
+li{
+             list-style-type: none;
+}
+#logo{
+             float: left;
+             padding-left: 60px;
+             margin-top: 15px;
+             font-size: 16px;
+}
+#logo p a {
+             text-decoration: none;
+             color: black;
+}
+#nav {
+             float: right;
+             font-size: 14px;
+             margin-top: 30px;
+             padding-left: 20px;
+             padding-right: 60px;
+            
+}
+#nav li {
+             display: inline;
+}
+.item {
+             margin: 0 20px 0 20px;
+             cursor: pointer;
+             transition: 0.3s;
+}
+.item a {
+             text-decoration: none;
+             color: black;
+}
+.item a:visited {
+             text-decoration: none;
+             color: black;
+}
+.item a:hover {
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+header{
+             overflow: hidden;
+             margin-bottom: 0;
+             position: relative;
+             z-index: 100;
+}
+.section-spacing{
+             margin-top: 300px;
+}
+
+/*section 1*/
+section{
+             margin-top: -150px;
+             z-index: 1;
+}
+#소제목 {
+             margin-left: 180px;
+             margin-top: -40px;
+             display: inline-block;
+}
+#소제목 p{
+             font-size: 20px;
+}
+
+#TAG {
+             font-family: "josefin";
+             margin-left: 180px;
+             padding-top: 10px;
+}
+#TAG p{
+             font-size: 20px;
+}
+#태그내용{
+             margin-left: 180px;
+             font-size: 14px;
+}
+#태그내용 p{
+             display: inline-block;
+             margin-right: 35px;
+}
+#태그내용 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+#소제목이미지{
+             display: inline-block;
+             position: relative;
+             top: 120px;
+             left: 580px;
+             margin-left: 114px;
+             width: 20%;
+             padding-top: 60px;
+}
+#소제목이미지 img{
+             width: 100%;
+}
+
+/*section 2*/
+#이미지1{
+             margin-left: 180px;
+             margin-top: 60px;
+             display: inline-block;
+             vertical-align: top;
+             width: 35%;
+             height: 480px;
+             /*border: solid 1px red;*/
+
+}
+#이미지1 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#이미지1 img:hover{
+             transform: scale(1.05);
+}
+#숫자이미지내용묶기{
+             display: inline-block;
+             vertical-align: top;
+             width: 35%;
+             margin-top: 55px;
+             margin-left: 141px;
+             /*border: solid 1px red;*/
+}           
+#숫자넘버1{
+             font-family: "josefin";
+             display: inline-block;           
+}
+#숫자넘버1 p{
+             font-size: 30px;
+}
+#이미지내용1{  
+             display: block;
+             padding: 0;
+             margin-top: 20px;
+             width: 100%;
+             line-height: 1.6;
+             font-size: 14px;
+             /*border: solid 1px red;*/
+
+}
+#태그내용2{
+            display: inline-block;
+            margin-top: 150px;
+            font-size: 14px;
+        
+}
+#태그내용2 p{
+            display: inline-block;
+            margin-right: 35px;
+}
+#태그내용2 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용2 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용2 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+/*section 3*/
+#숫자넘버묶기{
+            display: inline-block;
+            vertical-align: top;
+            width: 35%;
+            margin-left: 180px;
+            margin-top: 50px;
+}
+#숫자넘버2{
+            font-family: "josefin";
+            display: block;
+            margin-left: 0;
+            margin-top: 0;
+}
+#숫자넘버2 p{
+            font-size: 30px;
+}
+#이미지내용2{
+            margin-top: 20px;
+            padding: 0;
+            font-size: 14px;
+            line-height: 1.6;
+            display: block;
+            width: 100%;
+            /*border: solid 1px red;*/
+}
+#태그내용3{
+            margin-top: 150px;
+            font-size: 14px;
+}
+#태그내용3 p{
+            display: inline-block;
+            margin-right: 35px;
+}
+#태그내용3 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용3 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용3 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+#이미지2묶기{
+            display: inline-block;
+            vertical-align: top;
+            width: 35%;
+            margin-left: 141px;
+            margin-top: 50px;
+}
+#이미지2{
+            width: 100%;
+            height: 480px;
+            margin: 0;
+            /*border: solid 1px red;*/
+}
+#이미지2 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#이미지2 img:hover{
+             transform: scale(1.05);
+}
+
+/*section 4*/
+#이미지3{
+             margin-left: 180px;
+             margin-top: 160px;
+             display: inline-block;
+             vertical-align: top;
+             width: 35%;
+             height: 480px;
+             /*border: solid 1px red;*/
+
+}
+#이미지3 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#이미지3 img:hover{
+             transform: scale(1.05);
+}
+#숫자이미지내용묶기2{
+             display: inline-block;
+             vertical-align: top;
+             width: 35%;
+             margin-top: 157px;
+             margin-left: 141px;
+             /*border: solid 1px red;*/
+}           
+#숫자넘버3{
+             font-family: "josefin";
+             display: inline-block;           
+}
+#숫자넘버3 p{
+             font-size: 30px;
+}
+#이미지내용2{  
+             display: block;
+             padding: 0;
+             margin-top: 20px;
+             width: 100%;
+             line-height: 1.6;
+             font-size: 14px;
+             /*border: solid 1px red;*/
+
+}
+#태그내용4{
+            display: inline-block;
+            margin-top: 150px;
+            font-size: 14px;
+        
+}
+#태그내용4 p{
+            display: inline-block;
+            margin-right: 35px;
+}
+#태그내용4 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용4 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용4 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+
+/*section 5*/
+#숫자넘버묶기2{
+            display: inline-block;
+            vertical-align: top;
+            width: 35%;
+            margin-left: 180px;
+            margin-top: 50px;
+}
+#숫자넘버4{
+            font-family: "josefin";
+            display: block;
+            margin-left: 0;
+            margin-top: 0;
+}
+#숫자넘버4 p{
+            font-size: 30px;
+}
+#이미지내용3{
+            margin-top: 20px;
+            padding: 0;
+            font-size: 14px;
+            line-height: 1.6;
+            display: block;
+            width: 100%;
+            /*border: solid 1px red;*/
+}
+#태그내용5{
+            margin-top: 150px;
+            font-size: 14px;
+}
+#태그내용5 p{
+            display: inline-block;
+            margin-right: 35px;
+}
+#태그내용5 a{
+             text-decoration: none;
+             color: black;
+}
+#태그내용5 a:visited {
+             text-decoration: none;
+             color: black;
+}
+#태그내용5 a:hover{
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+#이미지4묶기{
+            display: inline-block;
+            vertical-align: top;
+            width: 35%;
+            margin-left: 141px;
+            margin-top: 50px;
+}
+#이미지4{
+            width: 100%;
+            height: 480px;
+            margin: 0;
+            /*border: solid 1px red;*/
+}
+#이미지4 img{
+             width: 100%;
+             transition: transform 0.8s ease-in-out;
+}
+#이미지4 img:hover{
+             transform: scale(1.05);
+}
+
+/*footers*/
+footer{
+            clear: both;
+            background-color: white;
+            color: black;
+            text-align: left;
+            font-size: 10px;
+            padding: 20px;
+            margin-top: 300px;
+}
+footer p{
+            display: inline-block;
+            margin:  0 10px 0 30px;
+}
+footer a{
+            text-decoration: none;
+            color: black;
+}
+/*반응형*/
+@media screen and (max-width: 768px) {
+#logo, #nav {
+             float: none;
+             text-align: center;
+             width: 100%;
+             padding: 0;
+}
+#nav{
+             line-height: 20px;
+             margin-top: 10px;
+}
+section{
+             margin-top: 20px;
+             padding-bottom: 50px;
+}
+.section-spacing{
+             margin-top: 50px;
+}
+#소제목{
+             margin-top: 10px;
+}
+#소제목, #TAG, #태그내용{
+             margin-left: 20px;
+             width: 90%;
+             display: block;
+}
+#태그내용 p{
+             margin-right: 20px;
+}
+#소제목이미지{
+             display: block;
+             position: static;
+             top: auto;
+             left: auto;
+             margin: 20px auto;
+             width: 80%;
+             padding-top: 0;
+}
+#이미지1, #이미지3{
+             display: block;
+             width: 80%;
+             margin: 30px auto 0 auto;
+             height: auto;
+}
+#숫자이미지내용묶기, #숫자이미지내용묶기2{
+             display: block;
+             width: 90%;
+             margin: 20px auto 0 auto;
+             padding: 0 20px;
+             box-sizing: border-box;
+}
+#이미지내용1, #이미지내용2, #이미지내용3{
+             width: 100%;
+}
+#태그내용2, #태그내용4{ 
+             margin-top: 30px;
+             display: block;
+}
+#숫자넘버묶기, #숫자넘버묶기2{
+             display: block;
+             width: 90%;
+             margin: 20px auto 0 auto;
+             padding: 0 20px;
+             box-sizing: border-box;
+}
+#태그내용3, #태그내용5{
+             margin-top: 30px;
+             display: block;
+}
+#이미지2묶기, #이미지4묶기{
+             display: block;
+             width: 80%;
+             margin: 30px auto;
+             padding: 0;
+}
+#이미지2, #이미지4{
+             height: auto;
+}
+footer{
+             clear: both;
+             position: static;
+             width: 100%;
+             text-align: left;
+             margin-top: 50px;
+}
+}
+</style>
+<body>
+    <header>
+        <div id="logo">
+            <p><a href="index.html">#yun.jeong</a></p>
+        </div>
+    <nav>
+        <ul id="nav">
+            <li class="item"><a href="prologue.html">prologue: 프롤로그</a></li>
+            <li class="item"><a href="vol.childhood.html">vol.childhood: 어린 시절</a></li>
+            <li class="item"><a href="vol.like.html">vol.like: 좋아하는 것</a></li>
+            <li class="item"><a href="vol.goingforward.html">vol.goinf forward: 앞으로</a></li>
+            <li class="item"><a href="epilogue.html">epilogue: 에필로그</a></li>
+        </ul>
+    </nav>
+    </header>
+<main>
+    <section>
+        <!--section 1-->
+        <div id="소제목">
+            <p>vol.childhood: 어린 시절</p>
+        </div>
+        <div id="소제목이미지">
+            <img src="image/소제목이미지 (2).jpg">
+        </div>
+        <div id="TAG">
+            <p>TAG</p>
+        </div>
+        <div id="태그내용">
+            <p><a href="#숫자이미지내용묶기">#쌍둥이</a></p><p><a href="#숫자이미지내용묶기">#수줍은</a></p><p><a href="#숫자넘버묶기2">#발랄한</a></p><p><a href="#숫자넘버묶기">#머리가 잘 안 자람</a></p><p><a href="#숫자이미지내용묶기2">#그림 그리기 좋아함</a></p>
+        </div>
+        
+        <!--section 2-->
+        <div id="이미지1">
+            <img src="image/vol.childhood/vol.childhood (2).png" width="100%">
+        </div>
+        <div id="숫자이미지내용묶기">
+            <div id="숫자넘버1">
+                <p>01</p>
+            </div>
+        <ul id="이미지내용1">
+            <p>나를 오래 전부터 알아온 분들은 알지만, 나는 이란성 쌍둥이로 나와 다르게 생겼지만 친구처럼 지내는 자매가 있다. 어렸을 땐 다투기도 했지만 시간이 흐고 크면서는 부딪힐 일이 적어져 친구처럼 지내고 있다. 나의 인생에서 가장 가까운 친구이자 가족이다. </p>
+        </ul>
+        <div id="태그내용2">
+            <p><a href="#숫자이미지내용묶기"></a>#쌍둥이</p><p><a href="#숫자이미지내용묶기">#수줍은</a></p>
+        </div>
+        </div> 
+    </section>
+
+    <section class="section-spacing">
+        <!--section 3-->
+        <div id="숫자넘버묶기">
+            <div id="숫자넘버2">
+                <p>02</p>
+        </div>
+        <ul id="이미지내용2">
+            <p>이 사진은 지금은 사라진 반포 한강공원 유채꽃 꽃밭에서 찍은 사진이다. 어릴적 사진을 쭉 보다 보면 머리가 짧은 것을 알 수 있는데, 특히 이 사진에서 두드러져서 가져와봤다. 특히 내 머리가 너무 안 자라서 외할머니께서 항상 머리 길이를 확인해 주셨던 기억도 함께 생각난다.</p>
+        </ul>
+        <div id="태그내용3">
+            <p><a href="#숫자넘버묶기">#머리가 잘 안 자람</a></p><p>#남자애 같음</p>
+        </div>
+        </div>
+       <div id="이미지2묶기">
+             <div id="이미지2">
+                <img src="image/vol.childhood/vol.childhood (1).png" width="100%">
+             </div>
+       </div>
+
+       <section class="section-spacing">
+       </section>
+       <!--section 4-->
+       <section></section>
+       <div id="이미지3">
+            <img src="image/vol.childhood/vol.childhood (3).png" width="100%">
+        </div>
+        <div id="숫자이미지내용묶기2">
+            <div id="숫자넘버3">
+                <p>03</p>
+            </div>
+        <ul id="이미지내용2">
+            <p>사진첩을 둘러보면서 느낀 점이 하나 있다. 그림이나 낙서를 하고 있는 사진이 많다는 것이다!! 특히 어렸을 때 캐릭터 그림을 나만의 시각을 입혀서 그리곤 했던 기억이 떠오른다. 이 때부터 그림이나 미술을 좋아한 것을 보니 지금의 내가 있게 된 것이 아닌가라는 생각이 든다.</p>
+        </ul>
+        <div id="태그내용4">
+            <p><a href="#숫자이미지내용묶기2">#그림 그리기 좋아함</a></p>
+        </div>
+        </div> 
+    </section>
+
+    <section class="section-spacing">
+        <!--section 5-->
+        <div id="숫자넘버묶기2">
+            <div id="숫자넘버2">
+                <p>04</p>
+        </div>
+        <ul id="이미지내용3">
+            <p>앞의 내용과 이어진다. 이 사진은 특히 개구지게 물감을 즐기는 모습이 드러난다. 부모님이 내가 미술을 좋아하는 걸 아셔서 어렸을 때뿐만 아니라 입시 때까지 미술 관련해 활동을 많이 지원해 주신 것에 깊은 감사를 느낀다.</p>
+        </ul>
+        <div id="태그내용5">
+            <p><a href="#숫자넘버묶기2">#발랄한</a></p><p><a href="#숫자넘버묶기2">#그림 그리기 좋아함</a></p>
+        </div>
+        </div>
+       <div id="이미지4묶기">
+             <div id="이미지4">
+                <img src="image/vol.childhood/vol.childhood (4).png" width="100%">
+             </div>
+       </div>
+
+
+
+       
+   
+
+    </section>
+</main>
+    <footer>
+        <p id="footer">#yun.jeong</p><br>
+        <p><a href="prologue.html">prologue: 프롤로그</a></p>
+        <p><a href="vol.childhood.html">vol.childhood: 어린 시절</a></p>
+        <p><a href="vol.like.html">vol.like: 좋아하는 것</a></p>
+        <p><a href="vol.goingforward.html">vol.going forward: 앞으로</a></p>
+        <p><a href="epilogue.html">epilogue: 에필로그</a></p>
+        <p>Copyright © Cho Yun Jeong. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>

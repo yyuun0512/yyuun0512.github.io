@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+<style>
+@font-face {
+             font-family:"GabiaHeuldot.otf";
+             src: url(font/GabiaHeuldot.otf);
+             font-display: block;
+}
+body{        height: 100%;
+             font-family: "GabiaHeuldot.otf";
+             margin: 0;
+}
+li{
+             list-style-type: none;
+}
+#logo {
+             float: left;
+             padding-left: 60px;
+             margin-top: 15px;
+             font-size: 16px;
+}
+#nav {
+             float: right;
+             font-size: 14px;
+             margin-top: 30px;
+             padding-left: 20px;
+             padding-right: 60px;
+}
+#nav li{
+             display: inline;
+}
+.item {
+             margin: 0 20px 0 20px;
+             cursor: pointer;
+             transition: 0.3s;
+}
+.item a{
+             text-decoration: none;
+             color: black;
+             position: relative;
+}
+.item a:visited {
+             text-decoration: none;
+             color: black;
+}
+.item a:hover {
+             text-decoration: underline;
+             text-underline-position: under;
+             color: rgb(0, 166, 255);
+}
+
+
+#main_image {
+             clear: both;
+             padding-top: 170px;
+             padding-left: 680px;
+}
+#main_image img {
+             max-width: 110%;
+}
+
+/*#main_slogan {
+clear: both;
+font-size: 50px;
+color: black;
+}*/
+footer {
+             clear: both;
+             background-color:white;
+             color: black;
+             text-align:left;
+             font-size: 10px;
+             padding: 20px;
+             margin-top: 300px;
+}
+footer p{
+             display: inline-block;
+             margin: 0 10px 0 30px;
+}
+footer a{
+             text-decoration: none;
+             color: black;
+}
+
+@media screen and (max-width: 768px) {
+#logo, #nav {
+             float: none;
+             text-align: center;
+             width: 100%;
+             padding: 0;
+}
+#nav {
+             line-height: 20px;
+             margin-top: 10px;
+}
+#main_image {
+             padding-left: 0;
+             text-align: center;
+            
+}
+#main_image img {
+             width: 90%;
+             height: auto;
+}
+footer{
+             clear: both;
+             position: static;
+             width: 100%;
+             text-align: left;
+             margin-top: 50px;
+}
+}
+</style>
+<body>
+<header>
+    <div id="logo">
+        <p>#yun.jeong</p>
+    </div>
+    <nav>
+        <ul id="nav">
+            <li class="item"><a href="prologue.html">prologue: 프롤로그</a></li>
+            <li class="item"><a href="vol.childhood.html">vol.childhood: 어린 시절</a></li>
+            <li class="item"><a href="vol.like.html">vol.like: 좋아하는 것</a></li>
+            <li class="item"><a href="vol.goingforward.html">vol.going forward: 앞으로</a></li>
+            <li class="item"><a href="epilogue.html">epilogue: 에필로그</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="main_image">
+        <img src="main/웹퍼블_북셀프 메인.png" height="400px">
+    </section>
+</main>
+
+<!-- 
+<div id="main_slogan">
+<p>hello.
+환영합니다
+</p>
+</div>... -->
+
+<footer>
+    <p id="footer">#yun.jeong</p><br>
+    <p><a href="prologue.html">prologue: 프롤로그</a></p>
+    <p><a href="vol.childhood.html">vol.childhood: 어린 시절</a></p>
+    <p><a href="vol.like.html">vol.like: 좋아하는 것</a></p>
+    <p><a href="vol.goingforward.html">vol.going forward: 앞으로</a></p>
+    <p><a href="epilogue.html">epilogue: 에필로그</a></p>
+    <p>Copyright © Cho Yun Jeong. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
